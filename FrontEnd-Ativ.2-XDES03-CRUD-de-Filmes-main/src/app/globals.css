@@ -1,0 +1,40 @@
+:root {
+  --spfc-red: #d71920;
+  --spfc-red-dark: #9f1117;
+  --spfc-black: #111111;
+  --spfc-white: #ffffff;
+  --spfc-gray: #f4f4f4;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background:
+    linear-gradient(90deg, var(--spfc-black) 0 8px, transparent 8px calc(100% - 8px), var(--spfc-black) calc(100% - 8px)),
+    linear-gradient(135deg, #ffffff 0%, #f2f2f2 100%);
+  color: var(--spfc-black);
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background: linear-gradient(90deg, var(--spfc-red) 0 33%, var(--spfc-white) 33% 66%, var(--spfc-black) 66% 100%);
+  z-index: 9999;
+}
+
+main {
+  width: 100%;
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+}

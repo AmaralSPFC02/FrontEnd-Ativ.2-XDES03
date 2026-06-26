@@ -1,0 +1,22 @@
+.header {
+  background: linear-gradient(135deg, var(--spfc-red) 0%, var(--spfc-black) 100%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 4.5rem;
+  padding: 0 2rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  position: sticky;
+  top: 8px;
+  z-index: 100;
+  border-bottom: 4px solid var(--spfc-white);
+}
+.nav-left { flex: 1; }
+.logo { font-size: 1.55rem; font-weight: 900; color: var(--spfc-white); text-decoration: none; display: flex; align-items: center; gap: 0.75rem; }
+.mini-escudo { display: inline-flex; align-items: center; justify-content: center; width: 2.25rem; height: 2.25rem; background: linear-gradient(180deg, var(--spfc-white) 0 40%, var(--spfc-red) 40% 70%, var(--spfc-black) 70% 100%); color: var(--spfc-black); border: 2px solid var(--spfc-white); border-radius: 0.35rem; font-size: 0.75rem; font-weight: 900; }
+.nav-right { flex: 1; display: flex; justify-content: flex-end; }
+a, ul { text-decoration: none; color: var(--spfc-white); }
+li { list-style: none; padding: 0.55rem 1rem; border-radius: 6px; font-weight: 700; }
+li:hover { background-color: rgba(255, 255, 255, 0.14); }
+ul { display: flex; align-items: center; gap: 0.5rem; padding: 0; margin: 0; }
+@media (max-width: 768px) { .header { padding: 0.75rem 1rem; flex-direction: column; gap: 0.75rem; } .nav-left, .nav-right { width: 100%; justify-content: center; text-align: center; } }
